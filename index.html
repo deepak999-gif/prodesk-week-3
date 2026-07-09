@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Cat Fact Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Random Cat Fact Generator</h1>
+
+        <form id="noteForm">
+            <label for="userNote">Optional Note</label>
+
+            <input
+                type="text"
+                id="userNote"
+                aria-label="User note"
+                placeholder="Enter a note"
+            >
+
+            <button
+                type="submit"
+                aria-label="Save Note"
+            >
+                Save Note
+            </button>
+        </form>
+
+        <button
+            id="factBtn"
+            aria-label="Generate Cat Fact"
+        >
+            Generate Cat Fact
+        </button>
+
+        <div
+            id="loading"
+            class="hidden"
+            aria-live="polite"
+        >
+            Loading...
+        </div>
+
+        <div
+            id="message"
+            aria-live="polite"
+        ></div>
+
+        <div id="factContainer">
+            No data found
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
